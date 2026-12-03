@@ -37,16 +37,35 @@ void text_contains() {
     (void)found;
 }
 
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int sable_boulder();
-extern "C" void radiant_signal();
-extern "C" void placid_hollow();
+extern "C" void frost_harbor();
+extern "C" void bright_cove();
+extern "C" void calm_orbit();
 
 int main() {
     gcd_triple();
     absolute_diff();
     binomial_small();
     text_contains();
-    radiant_signal();
-    placid_hollow();
+    swap_values();
+    min_of_two();
+    frost_harbor();
+    bright_cove();
+    calm_orbit();
     return sable_boulder();
 }
