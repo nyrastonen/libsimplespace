@@ -52,10 +52,27 @@ void min_of_two() {
     (void)m;
 }
 
+void count_zeros() {
+    int n = 102030;
+    int zeros = 0;
+    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
+    (void)zeros;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int sable_boulder();
-extern "C" void frost_harbor();
-extern "C" void bright_cove();
-extern "C" void calm_orbit();
+extern "C" void verdant_vale();
+extern "C" void mellow_lantern();
+extern "C" void gentle_hollow();
+extern "C" void clever_thicket();
 
 int main() {
     gcd_triple();
@@ -64,8 +81,11 @@ int main() {
     text_contains();
     swap_values();
     min_of_two();
-    frost_harbor();
-    bright_cove();
-    calm_orbit();
+    count_zeros();
+    count_spaces();
+    verdant_vale();
+    mellow_lantern();
+    gentle_hollow();
+    clever_thicket();
     return sable_boulder();
 }
